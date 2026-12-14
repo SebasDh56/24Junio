@@ -1,0 +1,8 @@
+import horarios from '../assets/images/horarios-24-junio-hd.png';
+import busCayambe from '../assets/images/bus-24-junio-frente-restaurado.png';
+import busIbarra from '../assets/images/bus-24-junio-carretera-restaurado.png';
+export const routeMapImage = busIbarra;
+export const terminalDetails = [
+ { id:'cayambe', name:'Cayambe', eyebrow:'Salida hacia Ibarra', description:'Punto de salida desde Cayambe con conexión directa a Ibarra. Revisa los turnos publicados y confirma la información en los canales de la compañía antes de viajar.', platform:'Terminal terrestre', office:'Cayambe · terminal terrestre', mapUrl:'https://www.google.com/maps/search/?api=1&query=Terminal+Terrestre+Cayambe', mapQuery:'Terminal Terrestre de Cayambe, Ecuador', photos:[{label:'Bus 24 de Junio',src:busCayambe,alt:'Bus de la Cooperativa 24 de Junio'},{label:'Horario compartido por la compañía',src:horarios,poster:true,alt:'Horario de salidas entre Cayambe e Ibarra'}], scheduleKey:'Cayambe-Ibarra' },
+ { id:'ibarra', name:'Ibarra', eyebrow:'Salida hacia Cayambe', description:'Punto de salida desde Ibarra hacia Cayambe. Consulta los horarios de referencia y confirma cualquier cambio directamente con la compañía.', platform:'Terminal terrestre', office:'Ibarra · terminal terrestre', mapUrl:'https://www.google.com/maps/search/?api=1&query=Terminal+Terrestre+Ibarra', mapQuery:'Terminal Terrestre de Ibarra, Ecuador', photos:[{label:'Unidad de la compañía',src:busIbarra,alt:'Bus de la Cooperativa 24 de Junio en carretera'},{label:'Horario compartido por la compañía',src:horarios,poster:true,alt:'Horario de salidas entre Ibarra y Cayambe'}], scheduleKey:'Ibarra-Cayambe' }
+];
